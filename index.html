@@ -1,0 +1,474 @@
+<!-- =========================================================================
+     SİİRT'İN GÜZELLİKLERİ VE TARİHSEL YAPISI - HTML5 FİNAL PROJESİ
+     HTML'de yorum satırları bu şekilde yazılır. Tarayıcı bu satırları ekranda
+     göstermez; sadece kodu okuyan kişilere (ve hocalara) açıklama sunar.
+     ========================================================================= -->
+
+<!-- <!DOCTYPE html>: Tarayıcıya bu belgenin en güncel HTML5 standardında yazıldığını bildirir -->
+<!DOCTYPE html>
+
+<!-- <html lang="tr">: HTML belgesinin başlangıç etiketidir. lang="tr" sayfa dilinin Türkçe olduğunu belirtir -->
+<html lang="tr">
+
+<!-- <head>: Sayfanın ekranda doğrudan görünmeyen ayar, başlık ve stil bağlantılarının yer aldığı üst bölümdür -->
+<head>
+    <!-- <meta charset="UTF-8">: Türkçe karakterlerin (ç, ğ, ı, İ, ö, ş, ü) bozuk çıkmadan görünmesini sağlar -->
+    <meta charset="UTF-8">
+
+    <!-- <meta name="viewport"...>: Sayfanın telefon, tablet ve bilgisayar ekranlarına uyumlu açılmasını sağlar -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- <meta name="description"...>: Arama motorları için web sitesinin kısa özet açıklamasını tanımlar -->
+    <meta name="description" content="Siirt'in doğal güzellikleri, tarihsel yapısı, kültürel mirası, fotoğrafları ve tanıtım videoları.">
+
+    <!-- <title>: Tarayıcının üst sekmesinde (tab) görünecek sayfa başlığını belirler -->
+    <title>Memleketim Siirt | Tarih ve Doğa Rehberi</title>
+
+    <!-- <link rel="stylesheet"...>: Tasarım (renk, yazı tipi, düzen) kurallarını içeren harici stil.css dosyasını sayfaya bağlar -->
+    <link rel="stylesheet" href="stil.css">
+</head>
+
+<!-- <body>: Web sayfasında kullanıcının gördüğü tüm yazı, fotoğraf, tablo, video ve formları kapsayan ana gövdedir -->
+<body>
+
+    <!-- =====================================================================
+         1. ÜST BİLGİ (HEADER) BÖLÜMÜ
+         ===================================================================== -->
+    <!-- <header>: Sayfanın en üstündeki tanıtım ve ana başlık alanını temsil eden anlamsal (semantik) HTML5 etiketidir -->
+    <header>
+        <!-- <h1>: Sayfanın en önemli ve en büyük ana başlığıdır (her sayfada bir tane olması önerilir) -->
+        <h1>Kadim Şehir: Memleketim Siirt</h1>
+
+        <!-- <p>: Paragraf etiketidir; başlığın altına kısa bir tanıtım sloganı ekler -->
+        <p>Botan'ın Görkemli Kanyonları, Tillo'nun İlim Mirası ve Binlerce Yıllık Tarih</p>
+    </header>
+
+    <!-- =====================================================================
+         2. GEZİNME MENÜSÜ (NAV) BÖLÜMÜ
+         ===================================================================== -->
+    <!-- <nav>: Web sitesinin gezinme (menü) bağlantılarını gruplayan anlamsal etikettir -->
+    <nav>
+        <!-- <ul> (Unordered List): Sırasız liste oluşturur; menü elemanları genellikle liste içinde yazılır -->
+        <ul>
+            <!-- <li> (List Item): Listenin her bir maddesidir -->
+            <!-- <a href="#...">: Bağlantı (link) etiketidir. "#" işareti aynı sayfa içindeki ilgili id bölümüne kaydırır -->
+            <li><a href="#hakkinda">Siirt Hakkında</a></li>
+            <li><a href="#tarih">Tarihsel Yapı</a></li>
+            <li><a href="#guzellikler">Fotoğraf Galerisi</a></li>
+            <li><a href="#kultur">Kültür ve Lezzetler</a></li>
+            <li><a href="#videolar">Tanıtım Videoları</a></li>
+            <li><a href="#iletisim">Ziyaretçi Defteri</a></li>
+        </ul>
+    </nav>
+
+    <!-- =====================================================================
+         3. ANA İÇERİK (MAIN) BÖLÜMÜ
+         ===================================================================== -->
+    <!-- <main>: Sayfanın asıl özgün içeriğini kapsayan ana gövde etiketidir -->
+    <main>
+
+        <!-- =================================================================
+             BÖLÜM 1: SİİRT HAKKINDA VE ANA FOTOĞRAF
+             ================================================================= -->
+        <!-- <section>: Sayfayı mantıklı konu bölümlerine ayırır. id="hakkinda" menüden buraya link vermemizi sağlar -->
+        <section id="hakkinda">
+            <!-- <h2>: İkinci seviye başlık etiketidir; bölüm başlıkları için kullanılır -->
+            <h2>Güneydoğu'nun İncisi: Siirt'e Hoş Geldiniz</h2>
+
+            <!-- <figure>: Bir fotoğrafı ve altındaki açıklamayı anlamlı bir bütün olarak gruplar -->
+            <figure class="hero-kapsayici">
+                <!-- <img>: Sayfaya fotoğraf ekler.
+                     src: Görselin klasör yolunu belirtir.
+                     alt: Görsel yüklenemezse veya görme engelli kullanıcılar için sesli okuyucuda okunacak açıklamadır.
+                     title: Fare imleci fotoğrafın üzerinde bekletildiğinde çıkan küçük ipucu yazısıdır. -->
+                <img
+                    src="gorseller/botan-vadisi.jpg"
+                    alt="Siirt Botan Vadisi Milli Parkı ve Delikli Taş manzarası"
+                    title="Botan Vadisi Milli Parkı - Siirt"
+                    class="hero-gorsel"
+                >
+                <!-- <figcaption>: <figure> içindeki görselin altına açıklama yazısı ekler -->
+                <figcaption>Botan Vadisi Milli Parkı ve Rasıl Hacar (Delikli Taş) — Siirt'in eşsiz doğal mirası</figcaption>
+            </figure>
+
+            <!-- <p>: Paragraf etiketi. <strong> içindeki kelimeleri kalın yaparak önemli olduğunu vurgular -->
+            <p>
+                <strong>Siirt</strong>, Güneydoğu Anadolu Bölgesi'nin doğusunda yer alan, köklü tarihi,
+                hoşgörü kültürü, ilim merkezleri ve nefes kesen doğasıyla Anadolu'nun en özel şehirlerinden biridir.
+                Mezopotamya ile Anadolu kültürlerinin kesiştiği bu kadim topraklar; Türkçe, Arapça ve Kürtçe'nin
+                yüzyıllardır kardeşçe konuşulduğu zengin bir medeniyet mozaiğine sahiptir.
+            </p>
+            <p>
+                Sarp kayalıkları arasından süzülen <strong>Botan Çayı</strong>, astronomi ve tasavvuf tarihiyle
+                ünlü <strong>Tillo</strong>, Selçuklu mirası <strong>Siirt Ulu Camii</strong> ve dünyaca meşhur
+                <strong>Siirt Fıstığı</strong> ile ziyaretçilerine hem tarihsel hem de doğal bir şölen sunar.
+            </p>
+        </section>
+
+        <!-- =================================================================
+             BÖLÜM 2: SİİRT'İN TARİHSEL YAPISI VE ZAMAN ÇİZELGESİ TABLOSU
+             ================================================================= -->
+        <!-- id="tarih": Menüdeki "Tarihsel Yapı" linkine tıklandığında sayfanın bu bölüme kaymasını sağlar -->
+        <section id="tarih">
+            <h2>Siirt'in Tarihsel Yapısı</h2>
+
+            <p>
+                Arkeolojik kazılar, Siirt ve çevresindeki yerleşimin <strong>Neolitik Çağ</strong>'a (yaklaşık
+                M.Ö. 10.000) kadar uzandığını göstermektedir. Özellikle Botan Vadisi çevresindeki Başur Höyük ve
+                Gusir Höyük buluntuları, bölgenin insanlık tarihinin en eski yerleşim alanlarından biri olduğunu
+                kanıtlar niteliktedir.
+            </p>
+            <p>
+                Tarih boyunca Sümerler, Asurlular, Persler, Romalılar, Abbasiler, Büyük Selçuklular, Artuklular
+                ve Osmanlı İmparatorluğu gibi pek çok büyük medeniyete ev sahipliği yapan Siirt; özellikle
+                <strong>Selçuklu ve Osmanlı dönemlerinde</strong> camileri, medreseleri, türbeleri ve özgün
+                <em>Cas Evleri</em> ile mimari bir kimlik kazanmıştır.
+            </p>
+
+            <!-- <table>: Verileri satır ve sütunlar halinde düzenli göstermek için kullanılan tablo etiketidir -->
+            <table>
+                <!-- <thead>: Tablonun sütun başlıklarını içeren üst kısmıdır -->
+                <thead>
+                    <!-- <tr> (Table Row): Tablo içinde tek bir yatay satır oluşturur -->
+                    <tr>
+                        <!-- <th> (Table Header): Kalın ve vurgulu sütun başlığı hücresidir -->
+                        <th>Dönem / Yüzyıl</th>
+                        <th>Hâkim Medeniyet</th>
+                        <th>Siirt'teki Tarihsel İzleri</th>
+                    </tr>
+                </thead>
+                <!-- <tbody>: Tablonun asıl veri satırlarını barındıran gövde kısmıdır -->
+                <tbody>
+                    <tr>
+                        <!-- <td> (Table Data): Tablo içindeki normal veri hücresidir -->
+                        <td>M.Ö. 10.000 - M.Ö. 3.000</td>
+                        <td>Neolitik ve Tunç Çağı</td>
+                        <td>Gusir Höyük ve Başur Höyük'teki erken dönem yerleşim ve arkeolojik buluntular</td>
+                    </tr>
+                    <tr>
+                        <td>12. Yüzyıl (1129)</td>
+                        <td>Büyük Selçuklu Devleti</td>
+                        <td>Siirt Ulu Camii'nin onarımı ve çinili tuğla minaresinin inşası</td>
+                    </tr>
+                    <tr>
+                        <td>18. Yüzyıl (1734)</td>
+                        <td>Osmanlı Dönemi (Tillo)</td>
+                        <td>Erzurumlu İbrahim Hakkı'nın Tillo'daki meşhur Işık Hadisesi astronomi düzeneği</td>
+                    </tr>
+                    <tr>
+                        <td>19. - 20. Yüzyıl</td>
+                        <td>Osmanlı ve Cumhuriyet</td>
+                        <td>Geleneksel Siirt Cas Evleri, saat kulesi ve Cumhuriyet ile birlikte il statüsü (1923)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- =================================================================
+             BÖLÜM 3: FOTOĞRAF GALERİSİ (TARİHİ VE DOĞAL GÜZELLİKLER)
+             ================================================================= -->
+        <!-- id="guzellikler": Menüdeki "Fotoğraf Galerisi" bağlantısının hedef noktasıdır -->
+        <section id="guzellikler">
+            <h2>Siirt'in Doğal Güzellikleri ve Tarihi Eserleri</h2>
+            <p>
+                Aşağıdaki kartlarda memleketim Siirt'in mutlaka görülmesi gereken tarihi yapılarını ve
+                doğa harikalarını fotoğraflarıyla birlikte inceleyebilirsiniz:
+            </p>
+
+            <!-- <div>: Sayfa düzenini (CSS Flexbox ile yan yana kartları) gruplamak için kullanılan genel kutu etiketidir -->
+            <div class="kart-grubu">
+
+                <!-- <article>: Kendi başına anlamlı ve bağımsız bir içerik kartını temsil eden anlamsal etikettir -->
+                <article class="yer-karti">
+                    <!-- Siirt Ulu Camii fotoğrafı -->
+                    <img
+                        src="gorseller/siirt-ulu-cami.jpg"
+                        alt="Siirt Ulu Camii ve Selçuklu döneminden kalma çinili minaresi"
+                        title="Siirt Ulu Camii"
+                    >
+                    <!-- .kart-icerik: Fotoğrafın altındaki başlık ve metni kenar boşluklu şekilde sarar -->
+                    <div class="kart-icerik">
+                        <!-- <h3>: Üçüncü seviye başlık (kart içindeki mekan adı) -->
+                        <h3>Siirt Ulu Camii</h3>
+                        <p>
+                            Büyük Selçuklu Sultanı Muğiseddin Mahmud döneminde 1129 yılında onarılan cami,
+                            Anadolu'nun en eski İslam eserlerindendir. Silindirik gövdeli, geometrik tuğla
+                            süslemeli ve turkuaz çinili minaresi Siirt'in simgesidir.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- 2. Kart: Tillo Kalesi ve Cam Seyir Terası -->
+                <article class="yer-karti">
+                    <img
+                        src="gorseller/tillo-kalesi.jpg"
+                        alt="Tillo Kalesi Cam Seyir Terası'ndan Botan Vadisi görünümü"
+                        title="Tillo Kalesi ve Cam Seyir Terası"
+                    >
+                    <div class="kart-icerik">
+                        <h3>Tillo Kalesi ve Cam Seyir Terası</h3>
+                        <p>
+                            İlim ve tasavvuf merkezi Tillo'da, Botan Vadisi'ne bakan sarp kayalıklar üzerine
+                            1.100 metre yükseklikte kurulu Cam Seyir Terası, ziyaretçilere vadinin
+                            nefes kesen kuşbakışı manzarasını sunar.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- 3. Kart: Veysel Karani Türbesi -->
+                <article class="yer-karti">
+                    <img
+                        src="gorseller/veysel-karani.jpg"
+                        alt="Baykan Ziyaret beldesindeki Veysel Karani Türbesi ve Camii"
+                        title="Veysel Karani Türbesi"
+                    >
+                    <div class="kart-icerik">
+                        <h3>Veysel Karani Türbesi</h3>
+                        <p>
+                            Baykan ilçesine bağlı Ziyaret beldesinde bulunan türbe, inanç turizminin en önemli
+                            merkezlerindendir. Her yıl Mayıs ayında düzenlenen anma günlerinde Türkiye'nin
+                            dört bir yanından yüz binlerce ziyaretçiyi ağırlar.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- 4. Kart: Tarihi Cas Evleri ve Siirt Kültürü -->
+                <article class="yer-karti">
+                    <img
+                        src="gorseller/siirt-kultur.jpg"
+                        alt="Geleneksel Siirt Cas Evleri mimarisi ve bakır kapta taze Siirt fıstığı"
+                        title="Tarihi Siirt Cas Evleri ve Siirt Fıstığı"
+                    >
+                    <div class="kart-icerik">
+                        <h3>Tarihi Cas Evleri ve Fıstık Diyarı</h3>
+                        <p>
+                            "Cas" adı verilen özel alçı harcı ve taşlarla yapılan tarihi Siirt evleri, yazın
+                            serin kışın sıcak tutan mimarisiyle ünlüdür. Bölge aynı zamanda dünyaca sevilen
+                            iri taneli Siirt fıstığının anavatanıdır.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- =================================================================
+             BÖLÜM 4: SİİRT KÜLTÜRÜ, BİLİM MİRASI VE LEZZETLERİ
+             ================================================================= -->
+        <!-- id="kultur": Menüdeki "Kültür ve Lezzetler" bağlantısının hedefidir -->
+        <section id="kultur">
+            <h2>Siirt'in Kültürel Mirası ve Yöresel Değerleri</h2>
+            <p>
+                Siirt yalnızca manzaralarıyla değil; bilim tarihine geçen buluşları, el sanatları ve
+                eşsiz mutfağıyla da Türkiye'nin en zengin şehirlerinden biridir:
+            </p>
+
+            <!-- <ul class="kultur-listesi">: Madde işaretli sırasız liste oluşturur -->
+            <ul class="kultur-listesi">
+                <!-- <li>: Her bir kültürel değeri ayrı madde olarak listeler -->
+                <li>
+                    <strong>Tillo Işık Hadisesi (UNESCO Geçici Miras Listesi):</strong>
+                    18. yüzyılda Erzurumlu İbrahim Hakkı Hazretleri'nin hocası İsmail Fakirullah için
+                    tasarladığı düzenek sayesinde, her yıl 21 Mart ve 23 Eylül ekinoks günlerinde doğan
+                    güneşin ilk ışıkları hocasının başucunu aydınlatır.
+                </li>
+                <li>
+                    <strong>Siirt Büryan Kebabı:</strong>
+                    Yer altına kazılan özel kuyu tandırlarda, saatlerce buharla ve meşe odunu ateşinde
+                    pişirilen, coğrafi işaretli meşhur Siirt lezzetidir.
+                </li>
+                <li>
+                    <strong>Perde Pilavı:</strong>
+                    İncecik açılmış hamurun içinde badem, kuş üzümü, baharatlı pirinç ve etle hazırlanan,
+                    düğünlerin ve özel misafir sofralarının baş tacıdır.
+                </li>
+                <li>
+                    <strong>Siirt Fıstığı ve Pervari Balı:</strong>
+                    İri taneli ve lezzetli Siirt fıstığı ile yüksek yaylalardan elde edilen doğal Pervari
+                    karakovan balı şehrin en meşhur tarım ürünleridir.
+                </li>
+                <li>
+                    <strong>Siirt Tiftik Battaniyesi:</strong>
+                    Tiftik keçisi yününden tamamen el dokumasıyla üretilen, hafif ve sıcak tutan geleneksel
+                    el sanatı ürünüdür.
+                </li>
+            </ul>
+        </section>
+
+        <!-- =================================================================
+             BÖLÜM 5: VİDEO GALERİSİ (YOUTUBE IFRAME VE HTML5 VIDEO ÖRNEĞİ)
+             ================================================================= -->
+        <!-- id="videolar": Menüdeki "Tanıtım Videoları" bağlantısının hedefidir -->
+        <section id="videolar">
+            <h2>Siirt Tanıtım ve Gezi Videoları</h2>
+            <p>
+                Siirt'in tarihi dokusunu, Botan Kanyonu'nun eşsiz doğasını ve Tillo'nun atmosferini
+                aşağıdaki videolardan izleyebilirsiniz:
+            </p>
+
+            <!-- .video-grubu: 3 adet YouTube videosunu yan yana düzenli şekilde sıralar -->
+            <div class="video-grubu">
+
+                <!-- 1. Video Kutusu -->
+                <div class="video-kutu">
+                    <!-- <iframe>: Başka bir web sitesindeki (burada YouTube) içeriği kendi sayfamızın içine gömmeye yarar.
+                         src: Gömülecek YouTube videosunun "embed" adresi.
+                         title: Erişilebilirlik için videonun açıklaması.
+                         allowfullscreen: Kullanıcının videoyu tam ekran yapabilmesine izin verir.
+                         loading="lazy": Sayfa ilk açıldığında videoyu gecikmeli yükleyerek hızı artırır.
+                         referrerpolicy: YouTube'un gömülü oynatıcı güvenlik kontrolünü sorunsuz geçmesini sağlar. -->
+                    <iframe
+                        src="https://www.youtube.com/embed/JnThX-ebodY"
+                        title="Siirt Tanıtım Filmi"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen
+                        loading="lazy"
+                    ></iframe>
+                    <h3>Siirt Tanıtım Filmi</h3>
+                    <p>
+                        Siirt'in tarihini, kültürünü ve doğal güzelliklerini anlatan resmi tanıtım filmi.
+                        <!-- target="_blank": Linki yeni sekmede açar. rel="noopener noreferrer": Güvenlik önlemidir -->
+                        <br>
+                        <a href="https://www.youtube.com/watch?v=JnThX-ebodY" target="_blank" rel="noopener noreferrer">
+                            YouTube'da Aç
+                        </a>
+                    </p>
+                </div>
+
+                <!-- 2. Video Kutusu -->
+                <div class="video-kutu">
+                    <iframe
+                        src="https://www.youtube.com/embed/zM5SSZF18P0"
+                        title="Siirt Delikli Taş, Botan Kanyonu ve Tillo Gezisi"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen
+                        loading="lazy"
+                    ></iframe>
+                    <h3>Delikli Taş, Botan Kanyonu ve Tillo</h3>
+                    <p>
+                        Siirt'in en popüler gezi rotalarını kapsayan detaylı belgesel ve gezi videosu.
+                        <br>
+                        <a href="https://www.youtube.com/watch?v=zM5SSZF18P0" target="_blank" rel="noopener noreferrer">
+                            YouTube'da Aç
+                        </a>
+                    </p>
+                </div>
+
+                <!-- 3. Video Kutusu -->
+                <div class="video-kutu">
+                    <iframe
+                        src="https://www.youtube.com/embed/zcCz1CFYS9c"
+                        title="Botan Kanyonu Doğa Keşfi"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen
+                        loading="lazy"
+                    ></iframe>
+                    <h3>Botan Vadisi Milli Parkı Keşfi</h3>
+                    <p>
+                        Botan Kanyonu ve Tillo Cam Seyir Terası'nın nefes kesen manzaraları.
+                        <br>
+                        <a href="https://www.youtube.com/watch?v=zcCz1CFYS9c" target="_blank" rel="noopener noreferrer">
+                            YouTube'da Aç
+                        </a>
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- =============================================================
+                 EK BİLGİ (ÖĞRENCİ NOTU - YEREL HTML5 <video> ETİKETİ ÖRNEĞİ):
+                 Eğer bilgisayarınızda kendi çektiğiniz "siirt-video.mp4" gibi bir
+                 video dosyası varsa, YouTube yerine aşağıdaki HTML5 <video>
+                 kodunun yorum işaretlerini kaldırarak doğrudan ekleyebilirsiniz:
+
+                 <video controls width="100%" poster="gorseller/botan-vadisi.jpg">
+                     <source src="videolar/siirt-video.mp4" type="video/mp4">
+                     Tarayıcınız HTML5 video etiketini desteklemiyor.
+                 </video>
+
+                 Açıklama:
+                 - controls: Oynat, duraklat, ses ve tam ekran düğmelerini gösterir.
+                 - poster: Video oynatılmadan önce görünecek kapak fotoğrafını belirler.
+                 - <source>: Video dosyasının yolunu ve formatını (video/mp4) tanımlar.
+                 ============================================================= -->
+        </section>
+
+        <!-- =================================================================
+             BÖLÜM 6: ZİYARETÇİ DEFTERİ / İLETİŞİM FORMU
+             ================================================================= -->
+        <!-- id="iletisim": Menüdeki "Ziyaretçi Defteri" bağlantısının hedefidir -->
+        <section id="iletisim">
+            <h2>Siirt Hakkında Görüşlerinizi Paylaşın</h2>
+            <p>
+                Siirt'i daha önce ziyaret ettiniz mi? En beğendiğiniz yeri veya önerilerinizi
+                aşağıdaki form aracılığıyla paylaşabilirsiniz.
+            </p>
+
+            <!-- <form>: Kullanıcıdan bilgi toplamak için kullanılan form etiketidir.
+                 action="#": Verinin gönderileceği adres (statik HTML projesinde sayfa içi "#" bırakılır).
+                 method="post": Form verilerinin sunucuya gönderilme yöntemini belirtir. -->
+            <form action="#" method="post">
+
+                <!-- 1. Form Alanı: Ad Soyad -->
+                <div class="form-alani">
+                    <!-- <label for="ad">: Giriş kutusunun etiketidir. for="ad" özelliği id="ad" olan kutuya bağlanır -->
+                    <label for="ad">Adınız Soyadınız:</label>
+                    <!-- <input type="text">: Tek satırlık metin giriş kutusu.
+                         placeholder: Kutunun içinde silik görünen örnek yazı.
+                         required: Bu alan doldurulmadan formun gönderilmesini engeller. -->
+                    <input type="text" id="ad" name="ad" placeholder="Örn: Şeyma Yılmaz" required>
+                </div>
+
+                <!-- 2. Form Alanı: E-posta -->
+                <div class="form-alani">
+                    <label for="eposta">E-posta Adresiniz:</label>
+                    <!-- type="email": Kullanıcının geçerli bir e-posta (@) formatı girmesini kontrol eder -->
+                    <input type="email" id="eposta" name="eposta" placeholder="ornek@eposta.com" required>
+                </div>
+
+                <!-- 3. Form Alanı: Açılır Liste (En Beğenilen Yer) -->
+                <div class="form-alani">
+                    <label for="favori-yer">Siirt'te En Çok Görmek İstediğiniz Yer:</label>
+                    <!-- <select>: Açılır seçim kutusu (dropdown menü) oluşturur -->
+                    <select id="favori-yer" name="favori-yer">
+                        <!-- <option>: Açılır listedeki her bir seçenektir -->
+                        <option value="botan">Botan Vadisi ve Delikli Taş</option>
+                        <option value="tillo">Tillo Kalesi ve Cam Seyir Terası</option>
+                        <option value="ulucami">Siirt Ulu Camii</option>
+                        <option value="veyselkarani">Veysel Karani Türbesi</option>
+                        <option value="casevleri">Tarihi Siirt Cas Evleri</option>
+                    </select>
+                </div>
+
+                <!-- 4. Form Alanı: Uzun Mesaj Kutusu -->
+                <div class="form-alani">
+                    <label for="mesaj">Mesajınız veya Notunuz:</label>
+                    <!-- <textarea>: Birden fazla satır yazı yazılabilen büyük metin kutusudur. rows="4" başlangıç satır yüksekliğidir -->
+                    <textarea id="mesaj" name="mesaj" rows="4" placeholder="Siirt hakkındaki düşüncelerinizi yazabilirsiniz..."></textarea>
+                </div>
+
+                <!-- <button type="submit">: Tıklandığında form verilerini gönderen düğmedir -->
+                <button type="submit">Görüşümü Gönder</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- =====================================================================
+         4. ALT BİLGİ (FOOTER) BÖLÜMÜ
+         ===================================================================== -->
+    <!-- <footer>: Sayfanın en altında telif hakkı, öğrenci adı ve ders bilgilerinin yer aldığı anlamsal etikettir -->
+    <footer>
+        <!-- &copy;: HTML özel karakter kodudur; ekranda telif hakkı (©) sembolünü gösterir -->
+        <p>&copy; 2026 Memleketim Siirt Tanıtım Web Sitesi — Tüm Hakları Saklıdır.</p>
+        <p>Yazılım Mühendisliği 1. Sınıf | Web Tasarımı Final Projesi</p>
+    </footer>
+
+<!-- </body>: Sayfa gövdesinin kapanış etiketi -->
+</body>
+
+<!-- </html>: HTML belgesinin kapanış etiketi -->
+</html>
