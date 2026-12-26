@@ -1,529 +1,123 @@
-/* ==========================================================================
-   SİİRT TANITIM WEB SİTESİ - STİL DOSYASI (stil.css)
-   Bu dosya, index.html sayfamızdaki yazı tiplerini, renkleri, boşlukları
-   ve kutu düzenlerini (tasarımını) belirler.
-   CSS'te yorum satırları bu şekilde eğik çizgi ve yıldız içine yazılır.
-   ========================================================================== */
+/* =====================================================================
+   SİİRT WEB SİTESİ - BASİT STİL DOSYASI (stil.css)
+   Bu dosya sayfanın renklerini, yazı tipini ve kutu düzenini belirler.
+   ===================================================================== */
 
-/* (*) Evrensel seçici: Sayfadaki TÜM HTML etiketlerine aynı anda kural uygular */
-* {
-    /* box-sizing: border-box -> Kutu genişliği hesaplanırken kenarlık ve iç boşluğu dahil eder */
-    box-sizing: border-box;
-    /* margin: 0 -> Tarayıcıların otomatik eklediği varsayılan dış boşlukları sıfırlar */
-    margin: 0;
-    /* padding: 0 -> Tarayıcıların otomatik eklediği varsayılan iç boşlukları sıfırlar */
-    padding: 0;
-}
-
-/* html etiketi: Sayfa içi menü linklerine (#tarih, #galeri vb.) tıklandığında yumuşak kaydırma sağlar */
-html {
-    /* scroll-behavior: smooth -> Sayfanın aniden sıçramak yerine akıcı şekilde kaymasını sağlar */
-    scroll-behavior: smooth;
-}
-
-/* body etiketi: Sayfanın tüm görünür gövdesinin genel özelliklerini belirler */
+/* body: Tüm sayfanın genel arka planını ve yazı tipini ayarlar */
 body {
-    /* font-family -> Sayfadaki yazı tipini belirler; ilki yoksa sıradaki yedek yazı tipi kullanılır */
-    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-    /* background-color -> Sayfanın arka plan rengi (Siirt taş mimarisini andıran sıcak krem tonu) */
-    background-color: #faf7f2;
-    /* color -> Genel metin rengi (göz yormayan koyu gri-siyah) */
-    color: #2b2b2b;
-    /* line-height -> Satırlar arasındaki dikey boşluğu (okunabilirliği) artırır */
-    line-height: 1.7;
+    font-family: Arial, sans-serif; /* Okunaklı standart yazı tipi */
+    background-color: #f4f1ea;      /* Açık krem arka plan rengi */
+    color: #222222;                 /* Koyu gri yazı rengi */
+    margin: 0;                      /* Sayfa kenarındaki varsayılan boşluğu kaldırır */
+    line-height: 1.6;               /* Satır aralığını açarak okumayı kolaylaştırır */
 }
 
-/* ==========================================================================
-   1. ÜST BİLGİ (HEADER) VE MENÜ (NAV) TASARIMI
-   ========================================================================== */
-
-/* header etiketi: Sayfanın en üstündeki başlık ve tanıtım şeridini biçimlendirir */
+/* header: Üst başlık şeridinin tasarımını yapar */
 header {
-    /* background -> İki renk arasında geçişli (gradient) arka plan (Siirt fıstığı/Botan yeşili tonları) */
-    background: linear-gradient(135deg, #1b4332, #2d6a4f);
-    /* color -> Başlık alanındaki yazıların rengini beyaz yapar */
-    color: #ffffff;
-    /* text-align: center -> İçindeki metinleri yatay olarak ortalar */
-    text-align: center;
-    /* padding -> Üstten/alttan 40px, sağdan/soldan 20px iç boşluk bırakır */
-    padding: 40px 20px;
-    /* border-bottom -> Alt kısma bakır/toprak tonunda 5px kalınlığında çizgi çeker */
-    border-bottom: 5px solid #c57b39;
+    background-color: #1e5631;      /* Koyu yeşil arka plan */
+    color: #ffffff;                 /* Beyaz yazı rengi */
+    text-align: center;             /* Yazıları ortalar */
+    padding: 25px 15px;             /* Üst-alt 25px, sağ-sol 15px iç boşluk */
 }
 
-/* header h1: Sadece header içindeki ana başlığı (h1) hedefler */
-header h1 {
-    /* font-size -> Yazı boyutunu büyütür (2.4rem yaklaşık 38px demektir) */
-    font-size: 2.4rem;
-    /* margin-bottom -> Başlık ile altındaki açıklama paragrafı arasında boşluk bırakır */
-    margin-bottom: 10px;
-    /* letter-spacing -> Harfler arasındaki boşluğu hafifçe açar */
-    letter-spacing: 1px;
-}
-
-/* header p: Header içindeki alt başlık paragrafını hedefler */
-header p {
-    /* font-size -> Alt başlığın yazı boyutu */
-    font-size: 1.1rem;
-    /* color -> Hafif kırık beyaz tonuyla göz yormaz */
-    color: #e9f5ee;
-}
-
-/* nav etiketi: Gezinme (menü) çubuğunun tasarımını yapar */
+/* nav: Menü çubuğunun tasarımını yapar */
 nav {
-    /* background-color -> Menü çubuğunun koyu yeşil arka plan rengi */
-    background-color: #143627;
-    /* position: sticky -> Sayfa aşağı kaydırıldığında menünün üstte yapışık kalmasını sağlar */
-    position: sticky;
-    /* top: 0 -> Yapışık (sticky) menünün ekranın en üst noktasından (0px) sabitlenmesini belirler */
-    top: 0;
-    /* z-index: 100 -> Kaydırma sırasında menünün diğer kutuların üstünde görünmesini sağlar */
-    z-index: 100;
-    /* box-shadow -> Menünün altına hafif bir gölge efekti verir */
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    background-color: #143b21;      /* Daha koyu yeşil menü arka planı */
+    text-align: center;             /* Menü linklerini ortalar */
+    padding: 12px;                  /* Menü içi boşluk */
 }
 
-/* nav ul: Menü içindeki sırasız listeyi (ul) yatay hale getirir */
-nav ul {
-    /* list-style: none -> Liste maddelerinin başındaki siyah yuvarlak noktaları kaldırır */
-    list-style: none;
-    /* display: flex -> Liste öğelerini alt alta değil, yan yana dizer */
-    display: flex;
-    /* justify-content: center -> Yan yana dizilen menü linklerini yatayda ortalar */
-    justify-content: center;
-    /* flex-wrap: wrap -> Küçük ekranlarda (telefon vb.) linkler sığmazsa alt satıra geçirir */
-    flex-wrap: wrap;
+/* nav a: Menüdeki her bir bağlantının görünümünü belirler */
+nav a {
+    color: #ffffff;                 /* Beyaz link yazısı */
+    text-decoration: none;          /* Linkin altındaki çizgiyi kaldırır */
+    margin: 0 15px;                 /* Linkler arasına sağdan soldan boşluk koyar */
+    font-weight: bold;              /* Yazıyı kalın yapar */
 }
 
-/* nav ul li a: Menüdeki her bir tıklanabilir bağlantıyı (a) biçimlendirir */
-nav ul li a {
-    /* display: block -> Bağlantının tüm alanını tıklanabilir kutu haline getirir */
-    display: block;
-    /* color -> Menü yazılarının rengi */
-    color: #ffffff;
-    /* text-decoration: none -> Linklerin altındaki varsayılan alt çizgiyi kaldırır */
-    text-decoration: none;
-    /* padding -> Linklerin etrafına rahat tıklanması için iç boşluk verir */
-    padding: 14px 20px;
-    /* font-weight -> Yazıyı yarı kalın (belirgin) yapar */
-    font-weight: 600;
-    /* transition -> Fare üzerine geldiğinde renk değişiminin 0.3 saniyede yumuşak olmasını sağlar */
-    transition: background-color 0.3s, color 0.3s;
+/* nav a:hover: Fare menü linkinin üzerine gelince altını çizer */
+nav a:hover {
+    text-decoration: underline;     /* Üzerine gelince alt çizgi ekler */
 }
 
-/* :hover sözde sınıfı -> Fare imleci menü linkinin üzerine geldiğinde çalışır */
-nav ul li a:hover {
-    /* background-color -> Üzerine gelinen linkin arka planını sıcak bakır rengi yapar */
-    background-color: #c57b39;
-    /* color -> Yazı rengini beyaz tutar */
-    color: #ffffff;
-}
-
-/* ==========================================================================
-   2. ANA İÇERİK ALANI (MAIN) VE BÖLÜMLER (SECTION)
-   ========================================================================== */
-
-/* main etiketi: Sayfanın orta ana gövdesini belirli bir genişlikte ortalar */
+/* main: Ana içeriği sayfanın ortasında 850px genişlikte tutar */
 main {
-    /* max-width: 1100px -> Çok büyük ekranlarda içeriğin aşırı yayılmasını engeller */
-    max-width: 1100px;
-    /* margin: 30px auto -> Üstten/alttan 30px boşluk bırakır, auto ile kutuyu yatayda ortalar */
-    margin: 30px auto;
-    /* padding: 0 20px -> Mobil/küçük ekranlarda içeriğin kenarlara yapışmasını önler */
-    padding: 0 20px;
+    max-width: 850px;               /* İçeriğin en fazla 850px geniş olmasını sağlar */
+    margin: 25px auto;              /* Üstten alttan 25px boşluk, yatayda ortalar */
+    padding: 0 15px;                /* Küçük ekranlarda kenarlara yapışmayı önler */
 }
 
-/* section etiketi: Her bir konu bölümünü (Tarih, Galeri, Videolar vb.) beyaz kart içine alır */
+/* section: Her bir konu bölümünü beyaz bir kutu içine alır */
 section {
-    /* background-color -> Bölüm kartının arka plan rengi */
-    background-color: #ffffff;
-    /* padding -> Kart içi kenar boşluğu */
-    padding: 30px;
-    /* margin-bottom -> Bölümler arasında 35px dikey boşluk bırakır */
-    margin-bottom: 35px;
-    /* border-radius -> Kutunun köşelerini 12px yuvarlatır */
-    border-radius: 12px;
-    /* box-shadow -> Karta derinlik hissi veren yumuşak gölge ekler */
-    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
-    /* border-top -> Her bölümün üstüne ince yeşil bir vurgu çizgisi koyar */
-    border-top: 4px solid #2d6a4f;
+    background-color: #ffffff;      /* Beyaz kutu arka planı */
+    padding: 20px;                  /* Kutu içi boşluk */
+    margin-bottom: 25px;            /* Bölümler arası boşluk */
+    border: 1px solid #dddddd;      /* İnce gri çerçeve */
+    border-radius: 8px;             /* Köşeleri hafifçe yuvarlatır */
 }
 
-/* section h2: Her bölümün ana başlığını biçimlendirir */
-section h2 {
-    /* color -> Bölüm başlık rengi */
-    color: #1b4332;
-    /* font-size -> Başlık yazı boyutu */
-    font-size: 1.75rem;
-    /* margin-bottom -> Başlık ile altındaki içerik arasına boşluk koyar */
-    margin-bottom: 18px;
-    /* padding-bottom -> Başlık ile alt çizgisi arasında iç boşluk bırakır */
-    padding-bottom: 8px;
-    /* border-bottom -> Başlığın altına ince krem-altın renginde ayırıcı çizgi ekler */
-    border-bottom: 2px solid #e6d5c3;
+/* h2: Bölüm başlıklarının rengini ve alt çizgisini ayarlar */
+h2 {
+    color: #1e5631;                 /* Yeşil başlık rengi */
+    border-bottom: 2px solid #c57b39; /* Başlık altına bakır rengi çizgi */
+    padding-bottom: 6px;            /* Yazı ile alt çizgi arası boşluk */
 }
 
-/* section p: Bölümler içindeki paragraflara alt boşluk verir */
-section p {
-    /* margin-bottom -> Paragrafların birbirine yapışmaması için 14px boşluk bırakır */
-    margin-bottom: 14px;
-    /* text-align: justify -> Paragraf metinlerini iki yana yaslı (dergi görünümünde) hizalar */
-    text-align: justify;
+/* h3: Alt başlıkların rengini ayarlar */
+h3 {
+    color: #8c4a16;                 /* Kahverengi-bakır tonu */
 }
 
-/* ==========================================================================
-   3. KARŞILAMA (HERO) FOTOĞRAFI VE AÇIKLAMA
-   ========================================================================== */
-
-/* .hero-kapsayici sınıfı (nokta ile başlar, HTML'de class="hero-kapsayici" ile çağrılır) */
-.hero-kapsayici {
-    /* text-align: center -> İçindeki görseli ve açıklamayı ortalar */
-    text-align: center;
-    /* margin-bottom -> Altındaki metinle arasına boşluk koyar */
-    margin-bottom: 20px;
-}
-
-/* .hero-gorsel: Ana tanıtım fotoğrafının boyutunu ve şeklini ayarlar */
-.hero-gorsel {
-    /* width: 100% -> Bulunduğu kutunun genişliğinin tamamını kaplar */
-    width: 100%;
-    /* max-height: 460px -> Fotoğrafın dikeyde çok uzun olmasını sınırlar */
-    max-height: 460px;
-    /* object-fit: cover -> Fotoğrafı bozmadan (sündürmeden) alana güzelce sığdırır */
-    object-fit: cover;
-    /* border-radius -> Fotoğrafın köşelerini yuvarlatır */
-    border-radius: 10px;
-    /* border -> Fotoğraf etrafına ince kenarlık ekler */
-    border: 3px solid #e6d5c3;
-}
-
-/* figcaption etiketi: Fotoğrafların altındaki küçük açıklama yazılarını biçimlendirir */
-figcaption {
-    /* font-size -> Normal metinden biraz daha küçük yazı boyutu */
-    font-size: 0.92rem;
-    /* color -> Açıklama yazısı için yumuşak gri ton */
-    color: #555555;
-    /* font-style: italic -> Yazıyı eğik (italik) yapar */
-    font-style: italic;
-    /* margin-top -> Fotoğraf ile altındaki yazı arasında boşluk bırakır */
-    margin-top: 8px;
-}
-
-/* ==========================================================================
-   4. TARİHSEL ZAMAN ÇİZELGESİ TABLOSU (TABLE)
-   ========================================================================== */
-
-/* table etiketi: Tarihsel dönemleri gösteren tabloyu biçimlendirir */
+/* table: Tarih tablosunun genişliğini ve kenarlık birleşimini ayarlar */
 table {
-    /* width: 100% -> Tabloyu bulunduğu bölümün tamamına yayar */
-    width: 100%;
-    /* border-collapse: collapse -> Hücre kenarlıklarının çift çizgi görünmesini engelleyip birleştirir */
-    border-collapse: collapse;
-    /* margin-top -> Üstündeki paragrafla arasına boşluk koyar */
-    margin-top: 15px;
+    width: 100%;                    /* Tabloyu kutu genişliğine yayar */
+    border-collapse: collapse;      /* Çift kenarlık çizgilerini tek çizgi yapar */
+    margin-top: 10px;               /* Üstten boşluk */
 }
 
-/* th (tablo başlık hücresi) ve td (tablo veri hücresi) ortak kuralları */
+/* th ve td: Tablo hücrelerine kenarlık ve iç boşluk verir */
 th, td {
-    /* border -> Her hücrenin etrafına 1px açık gri çizgi çeker */
-    border: 1px solid #d9d2c5;
-    /* padding -> Hücre içindeki yazıların çizgilere yapışmaması için iç boşluk verir */
-    padding: 12px 15px;
-    /* text-align: left -> Hücre metinlerini sola hizalar */
-    text-align: left;
+    border: 1px solid #cccccc;      /* Hücre kenarlığı */
+    padding: 10px;                  /* Hücre içi boşluk */
+    text-align: left;               /* Yazıları sola hizalar */
 }
 
-/* th: Sadece tablo başlık satırının renklerini ayarlar */
+/* th: Sadece tablo başlık satırını renklendirir */
 th {
-    /* background-color -> Başlık satırı arka plan rengi */
-    background-color: #2d6a4f;
-    /* color -> Başlık satırı yazı rengi */
-    color: #ffffff;
+    background-color: #1e5631;      /* Yeşil başlık arka planı */
+    color: #ffffff;                 /* Beyaz başlık yazısı */
 }
 
-/* tbody tr:nth-child(even) -> Tablonun çift sayılı satırlarını hafif renklendirir (okumayı kolaylaştırır) */
-tbody tr:nth-child(even) {
-    /* background-color -> Çift satırlara çok açık krem rengi verir */
-    background-color: #f6f2ea;
+/* .kutu: Fotoğraf ve video kartlarını ayırmak için kullanılan sınıf */
+.kutu {
+    background-color: #faf8f4;      /* Çok açık krem arka plan */
+    border: 1px solid #e2dcd0;      /* İnce çerçeve */
+    border-radius: 6px;             /* Yuvarlatılmış köşeler */
+    padding: 15px;                  /* Kutu içi boşluk */
+    margin-bottom: 20px;            /* Kutular arası dikey boşluk */
+    text-align: center;             /* Fotoğraf, video ve yazıları ortalar */
 }
 
-/* ==========================================================================
-   5. FOTOĞRAF GALERİSİ VE KART DÜZENİ (FLEXBOX)
-   ========================================================================== */
-
-/* .kart-grubu: Gezilecek yerler kartlarını yan yana ve düzenli sıralayan kapsayıcı kutu */
-.kart-grubu {
-    /* display: flex -> İçindeki kartları yan yana yerleştirir */
-    display: flex;
-    /* flex-wrap: wrap -> Bir satıra sığmayan kartları otomatik olarak alt satıra indirir */
-    flex-wrap: wrap;
-    /* gap: 24px -> Kartlar arasında yatay ve dikey 24px eşit boşluk bırakır */
-    gap: 24px;
-    /* margin-top -> Bölüm başlığı ile kartlar arasında boşluk açar */
-    margin-top: 20px;
+/* .kutu img: Fotoğrafların taşmadan düzgün görünmesini sağlar */
+.kutu img {
+    width: 100%;                    /* Kutunun genişliğine uyar */
+    max-width: 650px;               /* Fotoğrafın aşırı büyümesini sınırlar */
+    border-radius: 6px;             /* Fotoğraf köşelerini yuvarlatır */
 }
 
-/* .yer-karti: Her bir tarihi/doğal mekanı tanıtan tekil kart kutusu */
-.yer-karti {
-    /* flex: 1 1 300px -> Kart en az 300px genişlikte olur, boş alan varsa esneyip satırı doldurur */
-    flex: 1 1 300px;
-    /* background-color -> Kart içi hafif krem arka plan */
-    background-color: #fdfbf7;
-    /* border -> İnce çerçeve */
-    border: 1px solid #e6dfd5;
-    /* border-radius -> Kart köşelerini yuvarlatır */
-    border-radius: 10px;
-    /* overflow: hidden -> İçindeki görselin yuvarlatılmış köşelerden dışarı taşmasını engeller */
-    overflow: hidden;
-    /* transition -> Fare üzerine geldiğinde kartın hafifçe yükselmesi için geçiş süresi */
-    transition: transform 0.25s, box-shadow 0.25s;
+/* .kutu iframe: YouTube videolarının boyutunu ayarlar */
+.kutu iframe {
+    width: 100%;                    /* Genişliği kutuya uyar */
+    max-width: 650px;               /* En fazla 650px genişlik */
+    height: 360px;                  /* Video yüksekliği */
+    border: none;                   /* Varsayılan kenarlığı kaldırır */
+    border-radius: 6px;             /* Video köşelerini yuvarlatır */
 }
 
-/* .yer-karti:hover -> Fare imleci kartın üzerine geldiğinde hafif kaldırma efekti verir */
-.yer-karti:hover {
-    /* transform: translateY(-5px) -> Kartı 5 piksel yukarı kaldırır */
-    transform: translateY(-5px);
-    /* box-shadow -> Gölgeyi belirginleştirir */
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
-}
-
-/* .yer-karti img: Kartların içindeki fotoğrafları eşit yüksekliğe getirir */
-.yer-karti img {
-    /* width: 100% -> Fotoğraf kart genişliğini tam kaplar */
-    width: 100%;
-    /* height: 220px -> Tüm kart fotoğraflarının aynı hizada ve eşit yükseklikte olmasını sağlar */
-    height: 220px;
-    /* object-fit: cover -> Fotoğrafı oranını bozmadan kutuya sığdırır */
-    object-fit: cover;
-    /* display: block -> Görsel altında oluşabilen küçük boşluk çizgisini kaldırır */
-    display: block;
-}
-
-/* .kart-icerik: Kartın alt kısmındaki başlık ve açıklama metni alanı */
-.kart-icerik {
-    /* padding -> Metinlerin kart kenarlarından 18px içeride durmasını sağlar */
-    padding: 18px;
-}
-
-/* .kart-icerik h3: Kart içindeki mekan adını biçimlendirir */
-.kart-icerik h3 {
-    /* color -> Sıcak bakır-kahve başlık rengi */
-    color: #9c561d;
-    /* margin-bottom -> Başlık ile açıklama arasına boşluk bırakır */
-    margin-bottom: 10px;
-    /* font-size -> Alt başlık boyutu */
-    font-size: 1.25rem;
-}
-
-/* .kart-icerik p: Kart içindeki kısa açıklama yazısı */
-.kart-icerik p {
-    /* font-size -> Açıklama metni boyutu */
-    font-size: 0.96rem;
-    /* text-align: left -> Kısa kart metinlerinde sola hizalama daha düzgün görünür */
-    text-align: left;
-    /* margin-bottom: 0 -> Son paragrafta gereksiz alt boşluğu kaldırır */
-    margin-bottom: 0;
-}
-
-/* ==========================================================================
-   6. KÜLTÜR VE LEZZETLER LİSTESİ
-   ========================================================================== */
-
-/* .kultur-listesi: Siirt'e özgü kültürel değerleri listeleyen kutu */
-.kultur-listesi {
-    /* list-style-type: square -> Liste maddelerinin başına kare madde işareti koyar */
-    list-style-type: square;
-    /* padding-left -> Madde işaretlerinin kutu içinde görünmesi için soldan boşluk bırakır */
-    padding-left: 25px;
-    /* margin-top -> Üstteki paragrafla araya boşluk koyar */
-    margin-top: 12px;
-}
-
-/* .kultur-listesi li: Her bir liste maddesi arasındaki boşluğu ayarlar */
-.kultur-listesi li {
-    /* margin-bottom -> Maddeler arasına 10px dikey boşluk bırakır */
-    margin-bottom: 10px;
-}
-
-/* ==========================================================================
-   7. VİDEO GALERİSİ (YOUTUBE IFRAME VE HTML5 VIDEO)
-   ========================================================================== */
-
-/* .video-grubu: Videoları yan yana düzenli yerleştiren kapsayıcı */
-.video-grubu {
-    /* display: flex -> Video kutularını yan yana dizer */
-    display: flex;
-    /* flex-wrap: wrap -> Sığmayan videoları alt satıra alır */
-    flex-wrap: wrap;
-    /* gap: 24px -> Video kutuları arasında boşluk bırakır */
-    gap: 24px;
-    /* margin-top -> Başlıkla video alanı arasında boşluk açar */
-    margin-top: 20px;
-}
-
-/* .video-kutu: Her bir videoyu ve altındaki başlığı saran kutu */
-.video-kutu {
-    /* flex: 1 1 300px -> En az 300px genişlikte esnek kutu */
-    flex: 1 1 300px;
-    /* background-color -> Videoyu çerçeveleyen hafif arka plan */
-    background-color: #f6f2ea;
-    /* padding -> Kutu içi boşluk */
-    padding: 15px;
-    /* border-radius -> Köşeleri yuvarlatır */
-    border-radius: 10px;
-    /* border -> İnce kenarlık */
-    border: 1px solid #e0d6c8;
-}
-
-/* .video-kutu iframe: YouTube'dan yerleştirilen (embed) video çerçevesini biçimlendirir */
-.video-kutu iframe {
-    /* width: 100% -> Video kutusunun genişliğine tam oturur */
-    width: 100%;
-    /* height: 220px -> Video oynatıcının yüksekliği */
-    height: 220px;
-    /* border: none -> Eski tarayıcılarda çıkabilen iframe kenarlığını kaldırır */
-    border: none;
-    /* border-radius -> Video köşelerini yuvarlatır */
-    border-radius: 8px;
-}
-
-/* .video-kutu h3: Video başlığı */
-.video-kutu h3 {
-    /* color -> Koyu yeşil başlık rengi */
-    color: #1b4332;
-    /* font-size -> Video başlığı boyutu */
-    font-size: 1.08rem;
-    /* margin-top -> Video ile başlık arasındaki boşluk */
-    margin-top: 12px;
-    /* margin-bottom -> Başlık ile kısa açıklama arasındaki boşluk */
-    margin-bottom: 6px;
-}
-
-/* .video-kutu p: Video açıklaması */
-.video-kutu p {
-    /* font-size -> Küçük açıklama yazısı */
-    font-size: 0.9rem;
-    /* text-align: left -> Sola hizalı metin */
-    text-align: left;
-    /* margin-bottom: 0 -> Alt boşluk sıfır */
-    margin-bottom: 0;
-}
-
-/* .video-kutu a: Videoların altındaki "YouTube'da Aç" bağlantısını biçimlendirir */
-.video-kutu a {
-    /* display: inline-block -> Bağlantıya üstten boşluk (margin-top) verebilmek için kullanılır */
-    display: inline-block;
-    /* margin-top -> Açıklama metni ile link arasına boşluk bırakır */
-    margin-top: 8px;
-    /* color -> Bağlantı yazı rengi (Siirt yeşili) */
-    color: #1b4332;
-    /* font-weight: bold -> Linki kalın yaparak belirginleştirir */
-    font-weight: bold;
-    /* text-decoration: none -> Varsayılan alt çizgiyi kaldırır */
-    text-decoration: none;
-}
-
-/* .video-kutu a:hover -> Fare imleci linkin üzerine geldiğinde renk değiştirir ve alt çizgi çıkar */
-.video-kutu a:hover {
-    /* color -> Üzerine gelindiğinde bakır rengine döner */
-    color: #c57b39;
-    /* text-decoration: underline -> Tıklanabilir olduğunu göstermek için altını çizer */
-    text-decoration: underline;
-}
-
-/* ==========================================================================
-   8. ZİYARETÇİ / İLETİŞİM FORMU TASARIMI
-   ========================================================================== */
-
-/* .form-alani: Her bir etiket (label) ve giriş kutusunu (input) gruplar */
-.form-alani {
-    /* margin-bottom -> Form alanları arasında dikey boşluk bırakır */
-    margin-bottom: 16px;
-}
-
-/* label etiketi: Giriş kutularının başlık yazıları */
-label {
-    /* display: block -> Etiketin tek başına bir satır kaplamasını ve kutunun üstünde durmasını sağlar */
-    display: block;
-    /* font-weight: bold -> Etiket yazısını kalın yapar */
-    font-weight: bold;
-    /* margin-bottom -> Etiket ile giriş kutusu arasında küçük boşluk bırakır */
-    margin-bottom: 6px;
-    /* color -> Koyu yeşil ton */
-    color: #1b4332;
-}
-
-/* input, select ve textarea: Kullanıcının veri gireceği tüm form elemanları */
-input[type="text"],
-input[type="email"],
-select,
-textarea {
-    /* width: 100% -> Giriş kutularının tam genişlikte görünmesini sağlar */
-    width: 100%;
-    /* padding -> Kutunun içinde yazı yazarken rahat görünmesi için iç boşluk */
-    padding: 10px 12px;
-    /* border -> İnce çerçeve çizgisi */
-    border: 1px solid #c9bfb0;
-    /* border-radius -> Hafif yuvarlatılmış köşeler */
-    border-radius: 6px;
-    /* font-size -> Yazı boyutu */
-    font-size: 1rem;
-    /* font-family: inherit -> Body'deki aynı yazı tipini miras alır */
-    font-family: inherit;
-}
-
-/* button etiketi: Form gönderme düğmesi */
-button[type="submit"] {
-    /* background-color -> Düğmenin yeşil arka planı */
-    background-color: #2d6a4f;
-    /* color -> Düğme üzerindeki yazı rengi */
-    color: #ffffff;
-    /* border: none -> Varsayılan düğme kenarlığını kaldırır */
-    border: none;
-    /* padding -> Düğmenin boyutunu (iç boşluğunu) belirler */
-    padding: 12px 28px;
-    /* font-size -> Düğme yazı boyutu */
-    font-size: 1rem;
-    /* font-weight: bold -> Yazıyı kalın yapar */
-    font-weight: bold;
-    /* border-radius -> Düğme köşelerini yuvarlatır */
-    border-radius: 6px;
-    /* cursor: pointer -> Fare üzerine gelince el işareti (tıklanabilir) görünür */
-    cursor: pointer;
-    /* transition -> Renk geçişini yumuşatır */
-    transition: background-color 0.3s;
-}
-
-/* button:hover -> Fare gönder düğmesinin üzerine geldiğinde rengi koyulaşır */
-button[type="submit"]:hover {
-    /* background-color -> Sıcak bakır vurgusu */
-    background-color: #c57b39;
-}
-
-/* ==========================================================================
-   9. ALT BİLGİ (FOOTER) TASARIMI
-   ========================================================================== */
-
-/* footer etiketi: Sayfanın en altındaki telif hakkı ve öğrenci bilgisi bandı */
+/* footer: En alttaki bilgi alanının görünümünü ayarlar */
 footer {
-    /* background-color -> Koyu yeşil alt bilgi arka planı */
-    background-color: #143627;
-    /* color -> Açık renkli metin */
-    color: #e9f5ee;
-    /* text-align: center -> İçindeki metinleri ortalar */
-    text-align: center;
-    /* padding -> Üst/alt 25px, sağ/sol 15px iç boşluk */
-    padding: 25px 15px;
-    /* margin-top -> Ana içerikle alt bilgi arasına boşluk koyar */
-    margin-top: 40px;
-    /* border-top -> Üst kenara bakır çizgi */
-    border-top: 4px solid #c57b39;
-}
-
-/* footer p: Alt bilgideki paragraf satırları */
-footer p {
-    /* margin -> Satırlar arasında küçük boşluk */
-    margin: 5px 0;
-    /* font-size -> Yazı boyutu */
-    font-size: 0.95rem;
+    background-color: #143b21;      /* Koyu yeşil arka plan */
+    color: #ffffff;                 /* Beyaz yazı */
+    text-align: center;             /* Yazıyı ortalar */
+    padding: 15px;                  /* İç boşluk */
 }
