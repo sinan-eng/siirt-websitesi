@@ -1,56 +1,30 @@
-<!-- <!DOCTYPE html>: Tarayıcıya bu dosyanın HTML5 ile yazıldığını söyler -->
 <!DOCTYPE html>
-
-<!-- <html lang="tr">: HTML sayfasının başlangıcıdır, dilin Türkçe olduğunu belirtir -->
 <html lang="tr">
-
-<!-- <head>: Sayfa ayarları, başlık ve CSS bağlantısının bulunduğu üst bölümdür -->
 <head>
-    <!-- Türkçe karakterlerin (ç, ğ, ı, ö, ş, ü) düzgün görünmesini sağlar -->
     <meta charset="UTF-8">
-
-    <!-- Sayfanın telefon ve bilgisayar ekranlarına uyumlu açılmasını sağlar -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- Google Search Console site doğrulama etiketi -->
     <meta name="google-site-verification" content="2F1EPVeng7rtCoF-ovu9Exy5c1l1q9Jb6Zp4wdSIQ3Y" />
-
-    <!-- Tarayıcı sekmesinde görünecek sayfa başlığı -->
     <title>Memleketim Siirt</title>
-
-    <!-- Harici tasarım (CSS) dosyasını bu HTML sayfasına bağlar -->
     <link rel="stylesheet" href="stil.css">
 </head>
-
-<!-- <body>: Ekranda görünen tüm yazı, fotoğraf ve videolar bu etiketin içindedir -->
 <body>
 
-    <!-- <header>: Sayfanın en üstündeki ana başlık bölümüdür -->
     <header>
-        <!-- <h1>: Sayfanın en büyük ana başlığıdır -->
         <h1>Memleketim Siirt</h1>
-        <!-- <p>: Başlığın altındaki kısa açıklama paragrafıdır -->
         <p>Siirt'in Doğal Güzellikleri ve Tarihsel Yapısı</p>
     </header>
 
-    <!-- <nav>: Sayfa içi menü bağlantılarının bulunduğu bölümdür -->
     <nav>
-        <!-- <a>: Tıklandığında sayfa içindeki ilgili id bölümüne giden bağlantılardır -->
         <a href="#tarih">Tarihsel Yapı</a>
         <a href="#fotograflar">Fotoğraflar</a>
         <a href="#videolar">Videolar</a>
     </nav>
 
-    <!-- <main>: Sayfanın ana içeriğini kapsayan bölümdür -->
     <main>
 
-        <!-- 1. BÖLÜM: SİİRT HAKKINDA VE TARİHSEL YAPISI -->
-        <!-- <section>: Sayfayı konu başlıklarına göre böler -->
         <section id="tarih">
-            <!-- <h2>: Bölüm başlığıdır -->
             <h2>Siirt'in Tarihsel Yapısı</h2>
 
-            <!-- <p>: Paragraf etiketi, <strong> ise kelimeleri kalın yapar -->
             <p>
                 <strong>Siirt</strong>, Güneydoğu Anadolu Bölgesi'nde yer alan, binlerce yıllık geçmişe sahip
                 kadim bir şehirdir. Tarih boyunca Sümerler, Asurlular, Büyük Selçuklular ve Osmanlılar gibi
@@ -62,19 +36,14 @@
                 ve yöreye özgü <strong>Cas Evleri</strong> ile zengin bir tarihsel mirasa sahiptir.
             </p>
 
-            <!-- <h3>: Alt başlık etiketidir -->
             <h3>Kısa Tarih Tablosu</h3>
 
-            <!-- <table>: Bilgileri düzenli satır ve sütunlar halinde gösterir -->
             <table>
-                <!-- <tr>: Tablo satırı oluşturur -->
                 <tr>
-                    <!-- <th>: Kalın tablo başlık hücresidir -->
                     <th>Dönem</th>
                     <th>Önemli Eser / Olay</th>
                 </tr>
                 <tr>
-                    <!-- <td>: Normal tablo veri hücresidir -->
                     <td>1129 (Selçuklu)</td>
                     <td>Siirt Ulu Camii'nin onarılması ve çinili minaresi</td>
                 </tr>
@@ -90,23 +59,18 @@
 
             <h3>Siirt'in Meşhur Değerleri</h3>
 
-            <!-- <ul>: Madde işaretli sırasız liste oluşturur -->
             <ul>
-                <!-- <li>: Listenin her bir maddesidir -->
                 <li><strong>Botan Vadisi:</strong> Derin kanyonları ve Delikli Taş (Rasıl Hacar) ile ünlü milli park.</li>
                 <li><strong>Siirt Fıstığı ve Büryan Kebabı:</strong> Şehrin dünyaca tanınan yöresel lezzetleri.</li>
                 <li><strong>Tillo Işık Hadisesi:</strong> Ekinoks günlerinde güneş ışığının türbeyi aydınlatması olayı.</li>
             </ul>
         </section>
 
-        <!-- 2. BÖLÜM: FOTOĞRAF GALERİSİ -->
         <section id="fotograflar">
             <h2>Siirt'ten Fotoğraflar</h2>
 
-            <!-- <div>: Her bir fotoğrafı ve açıklamasını tek bir kutuda toplar -->
             <div class="kutu">
                 <h3>1. Botan Vadisi ve Delikli Taş</h3>
-                <!-- <img>: Sayfaya resim ekler. src dosya yolunu, alt resim açıklaması bilgisini verir -->
                 <img src="gorseller/botan-vadisi.jpg" alt="Botan Vadisi ve Delikli Taş manzarası">
                 <p>Botan Nehri'nin oluşturduğu sarp kanyonlar ve Rasıl Hacar (Delikli Taş) Siirt'in en ünlü doğa harikasıdır.</p>
             </div>
@@ -136,20 +100,17 @@
             </div>
         </section>
 
-        <!-- 3. BÖLÜM: TANITIM VİDEOLARI -->
         <section id="videolar">
             <h2>Siirt Tanıtım Videoları</h2>
 
             <div class="kutu">
                 <h3>Siirt Tanıtım Filmi</h3>
-                <!-- <iframe>: YouTube'daki bir videoyu kendi sayfamızın içine yerleştirmek için kullanılır -->
                 <iframe
                     src="https://www.youtube.com/embed/JnThX-ebodY"
                     title="Siirt Tanıtım Filmi"
                     referrerpolicy="strict-origin-when-cross-origin"
                     allowfullscreen
                 ></iframe>
-                <!-- target="_blank": Bağlantının yeni sekmede açılmasını sağlar -->
                 <p><a href="https://www.youtube.com/watch?v=JnThX-ebodY" target="_blank">Videoyu YouTube'da Aç</a></p>
             </div>
 
@@ -167,9 +128,7 @@
 
     </main>
 
-    <!-- <footer>: Sayfanın en altındaki bilgi şerididir -->
     <footer>
-        <!-- &copy;: Ekranda telif hakkı (©) işareti gösterir -->
         <p>&copy; 2026 Memleketim Siirt | Sinan Tan</p>
     </footer>
 

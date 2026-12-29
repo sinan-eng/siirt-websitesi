@@ -1,123 +1,102 @@
-/* =====================================================================
-   SİİRT WEB SİTESİ - BASİT STİL DOSYASI (stil.css)
-   Bu dosya sayfanın renklerini, yazı tipini ve kutu düzenini belirler.
-   ===================================================================== */
-
-/* body: Tüm sayfanın genel arka planını ve yazı tipini ayarlar */
 body {
-    font-family: Arial, sans-serif; /* Okunaklı standart yazı tipi */
-    background-color: #f4f1ea;      /* Açık krem arka plan rengi */
-    color: #222222;                 /* Koyu gri yazı rengi */
-    margin: 0;                      /* Sayfa kenarındaki varsayılan boşluğu kaldırır */
-    line-height: 1.6;               /* Satır aralığını açarak okumayı kolaylaştırır */
+    font-family: Arial, sans-serif;
+    background-color: #f4f1ea;
+    color: #222222;
+    margin: 0;
+    line-height: 1.6;
 }
 
-/* header: Üst başlık şeridinin tasarımını yapar */
 header {
-    background-color: #1e5631;      /* Koyu yeşil arka plan */
-    color: #ffffff;                 /* Beyaz yazı rengi */
-    text-align: center;             /* Yazıları ortalar */
-    padding: 25px 15px;             /* Üst-alt 25px, sağ-sol 15px iç boşluk */
+    background-color: #1e5631;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 15px;
 }
 
-/* nav: Menü çubuğunun tasarımını yapar */
 nav {
-    background-color: #143b21;      /* Daha koyu yeşil menü arka planı */
-    text-align: center;             /* Menü linklerini ortalar */
-    padding: 12px;                  /* Menü içi boşluk */
+    background-color: #143b21;
+    text-align: center;
+    padding: 12px;
 }
 
-/* nav a: Menüdeki her bir bağlantının görünümünü belirler */
 nav a {
-    color: #ffffff;                 /* Beyaz link yazısı */
-    text-decoration: none;          /* Linkin altındaki çizgiyi kaldırır */
-    margin: 0 15px;                 /* Linkler arasına sağdan soldan boşluk koyar */
-    font-weight: bold;              /* Yazıyı kalın yapar */
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
 }
 
-/* nav a:hover: Fare menü linkinin üzerine gelince altını çizer */
 nav a:hover {
-    text-decoration: underline;     /* Üzerine gelince alt çizgi ekler */
+    text-decoration: underline;
 }
 
-/* main: Ana içeriği sayfanın ortasında 850px genişlikte tutar */
 main {
-    max-width: 850px;               /* İçeriğin en fazla 850px geniş olmasını sağlar */
-    margin: 25px auto;              /* Üstten alttan 25px boşluk, yatayda ortalar */
-    padding: 0 15px;                /* Küçük ekranlarda kenarlara yapışmayı önler */
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 0 15px;
 }
 
-/* section: Her bir konu bölümünü beyaz bir kutu içine alır */
 section {
-    background-color: #ffffff;      /* Beyaz kutu arka planı */
-    padding: 20px;                  /* Kutu içi boşluk */
-    margin-bottom: 25px;            /* Bölümler arası boşluk */
-    border: 1px solid #dddddd;      /* İnce gri çerçeve */
-    border-radius: 8px;             /* Köşeleri hafifçe yuvarlatır */
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 25px;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
 }
 
-/* h2: Bölüm başlıklarının rengini ve alt çizgisini ayarlar */
 h2 {
-    color: #1e5631;                 /* Yeşil başlık rengi */
-    border-bottom: 2px solid #c57b39; /* Başlık altına bakır rengi çizgi */
-    padding-bottom: 6px;            /* Yazı ile alt çizgi arası boşluk */
+    color: #1e5631;
+    border-bottom: 2px solid #c57b39;
+    padding-bottom: 6px;
 }
 
-/* h3: Alt başlıkların rengini ayarlar */
 h3 {
-    color: #8c4a16;                 /* Kahverengi-bakır tonu */
+    color: #8c4a16;
 }
 
-/* table: Tarih tablosunun genişliğini ve kenarlık birleşimini ayarlar */
 table {
-    width: 100%;                    /* Tabloyu kutu genişliğine yayar */
-    border-collapse: collapse;      /* Çift kenarlık çizgilerini tek çizgi yapar */
-    margin-top: 10px;               /* Üstten boşluk */
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
 }
 
-/* th ve td: Tablo hücrelerine kenarlık ve iç boşluk verir */
 th, td {
-    border: 1px solid #cccccc;      /* Hücre kenarlığı */
-    padding: 10px;                  /* Hücre içi boşluk */
-    text-align: left;               /* Yazıları sola hizalar */
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: left;
 }
 
-/* th: Sadece tablo başlık satırını renklendirir */
 th {
-    background-color: #1e5631;      /* Yeşil başlık arka planı */
-    color: #ffffff;                 /* Beyaz başlık yazısı */
+    background-color: #1e5631;
+    color: #ffffff;
 }
 
-/* .kutu: Fotoğraf ve video kartlarını ayırmak için kullanılan sınıf */
 .kutu {
-    background-color: #faf8f4;      /* Çok açık krem arka plan */
-    border: 1px solid #e2dcd0;      /* İnce çerçeve */
-    border-radius: 6px;             /* Yuvarlatılmış köşeler */
-    padding: 15px;                  /* Kutu içi boşluk */
-    margin-bottom: 20px;            /* Kutular arası dikey boşluk */
-    text-align: center;             /* Fotoğraf, video ve yazıları ortalar */
+    background-color: #faf8f4;
+    border: 1px solid #e2dcd0;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 20px;
+    text-align: center;
 }
 
-/* .kutu img: Fotoğrafların taşmadan düzgün görünmesini sağlar */
 .kutu img {
-    width: 100%;                    /* Kutunun genişliğine uyar */
-    max-width: 650px;               /* Fotoğrafın aşırı büyümesini sınırlar */
-    border-radius: 6px;             /* Fotoğraf köşelerini yuvarlatır */
+    width: 100%;
+    max-width: 650px;
+    border-radius: 6px;
 }
 
-/* .kutu iframe: YouTube videolarının boyutunu ayarlar */
 .kutu iframe {
-    width: 100%;                    /* Genişliği kutuya uyar */
-    max-width: 650px;               /* En fazla 650px genişlik */
-    height: 360px;                  /* Video yüksekliği */
-    border: none;                   /* Varsayılan kenarlığı kaldırır */
-    border-radius: 6px;             /* Video köşelerini yuvarlatır */
+    width: 100%;
+    max-width: 650px;
+    height: 360px;
+    border: none;
+    border-radius: 6px;
 }
 
-/* footer: En alttaki bilgi alanının görünümünü ayarlar */
 footer {
-    background-color: #143b21;      /* Koyu yeşil arka plan */
-    color: #ffffff;                 /* Beyaz yazı */
-    text-align: center;             /* Yazıyı ortalar */
-    padding: 15px;                  /* İç boşluk */
+    background-color: #143b21;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
 }

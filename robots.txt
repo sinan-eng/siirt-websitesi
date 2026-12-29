@@ -1,6 +1,4 @@
-# Arama motoru botlarına (Googlebot vb.) sitemizdeki tüm sayfaları tarama izni verir
 User-agent: *
 Allow: /
 
-# Site haritası (sitemap.xml) dosyamızın adresini arama motorlarına bildirir
 Sitemap: https://sinan-eng.github.io/siirt-websitesi/sitemap.xml
